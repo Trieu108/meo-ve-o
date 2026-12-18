@@ -122,8 +122,8 @@ Màn 1 có 3 loại mèo. Hàng ổ 7 chỗ chứa tối đa 2×3 = 6 con lẻ n
 Cho người thật chơi thử và đo xem họ thua ở đâu, sau đó chỉnh đường cong độ khó: chỉ số "bấm bừa" chưa phản ánh hết cảm giác của người chơi. Tiếp theo là thêm chướng ngại mới (mèo bị khoá cần chìa, mèo ẩn loại) và một trình chỉnh sửa màn trên web dùng chính bộ giải, để làm hàng trăm màn nhanh hơn.
 
 ## Nguồn tài nguyên
-- Ảnh nền màn hình chính, nền vườn trong màn chơi, tile gỗ/đá: *(điền nguồn)*. Các nút trên ảnh là phần tử HTML thật đặt theo toạ độ ảnh, nên số liệu (sao, xu, màn tiếp theo) là số thật.
-- Hình mèo, nhà, ổ, dấu chân: *(điền nguồn của bạn, ví dụ "tự tạo bằng công cụ AI …")*, cắt bằng `tools/slice_assets.py`.
+- Ảnh nền màn hình chính, nền vườn trong màn chơi, tile gỗ/đá: tự tạo bằng ChatGPT (tạo ảnh). Các nút trên ảnh là phần tử HTML thật đặt theo toạ độ ảnh, nên số liệu (sao, xu, màn tiếp theo) là số thật.
+- Hình mèo, nhà, ổ, dấu chân: tự tạo bằng ChatGPT (tạo ảnh), cắt bằng `tools/slice_assets.py`.
 - Âm thanh: tạo bằng Web Audio API ngay trong code, không dùng file ngoài.
 - Không dùng code hay tài nguyên của game gốc.
 

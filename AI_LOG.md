@@ -3,7 +3,7 @@
 | Việc | Công cụ | AI làm gì | Bạn phải sửa gì |
 |---|---|---|---|
 | Phân tích luật & lập kế hoạch | Claude Code | Rút luật từ ảnh chụp game gốc (xe "có mắt" = có đường ra, hàng 7 chỗ, chèn cạnh xe cùng màu); đề xuất web thuần, tách `core.js` / `main.js`, màn dạng JSON | Chơi thử game gốc để kiểm lại luật; yêu cầu thay xe bằng mèo và chạy tốt trên điện thoại |
-| Tạo hình mèo & đồ vật | *(điền công cụ tạo ảnh)* | Vẽ sprite sheet các loại mèo (thức/ngủ), nhà, ổ, tile gỗ/đá, nền vườn | *(điền)* |
+| Tạo hình mèo & đồ vật | ChatGPT (tạo ảnh) | Vẽ sprite sheet các loại mèo (thức/ngủ), nhà, ổ, tile gỗ/đá, nền vườn, ảnh màn hình chính | Mô tả phong cách và tạo lại vài lần cho đồng bộ; các vật trong sheet dính nhau nên phải cắt lại bằng script |
 | Cắt sprite & tile | Claude Code | Viết `tools/slice_assets.py` (tách theo vùng alpha; tile đo toạ độ tay vì các tấm dính nhau) | Lần đầu nhóm nhầm 2 vật dính nhau → bỏ bước "nở" vùng ở hàng đồ vật |
 | Logic tìm đường & hàng ổ | Claude Code | BFS tìm mèo thức và đường ra; chèn mèo cạnh con cùng loại; đủ 3 thì ghép | — |
 | Bộ giải màn (bonus) | Claude Code | DFS có ghi nhớ; nhận ra hàng ổ = (số đã lấy mod 3) nên trạng thái chỉ là tập mèo đã lấy | Đổi thước đo từ "số bước tối thiểu" (luôn = số mèo, vô nghĩa) sang "tỉ lệ thắng khi bấm bừa" và "số ô hàng ổ cần dùng" |
@@ -16,4 +16,4 @@
 | 4 booster | Claude Code | Hoàn tác, Xáo trộn (bộ giải xác nhận còn thắng), Thêm ô (cứu được khi vừa thua), Nam châm | Đưa ảnh mẫu 4 nút và mô tả tác dụng từng nút |
 | Bàn chơi, tường & nền | Claude Code | Bàn kín mèo, viền ván gỗ + góc đá + vách khối gỗ, nền vườn | Nhận xét còn nhiều ô trống thừa, tường lệch → yêu cầu làm gọn và xếp ván đối xứng |
 | Phân biệt loại mèo | Claude Code | Thử đĩa màu dưới mỗi con mèo | Không thích đĩa màu → bỏ hẳn mèo tam thể (quá giống mèo cam), sinh lại màn 5 |
-| README & kiểm thử | Claude Code | Viết README trả lời 4 câu; test tự động chơi hết 5 màn và từng booster trong trình duyệt | *(tự đọc lại README, sửa theo ý mình)* |
+| README & kiểm thử | Claude Code | Viết README trả lời 4 câu; test tự động chơi hết 5 màn và từng booster trong trình duyệt | Đọc lại README, kiểm tra các con số độ khó và nội dung 4 câu trả lời |
