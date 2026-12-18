@@ -1,0 +1,21 @@
+{
+  "name": "Màn 3 · Phòng chữ T",
+  "difficulty": "Khá khó",
+  "hint": "Vách gỗ ngăn mèo thành từng phòng — để ý mèo ở phòng trong.",
+  "slots": 7,
+  "legend": {
+    "O": "orange",
+    "W": "white",
+    "B": "black",
+    "C": "gray",
+    "S": "siamese"
+  },
+  "grid": [
+    "#######",
+    "#WS#BC#",
+    "#BW#BW#",
+    "#C###O#",
+    "#OCSSO#",
+    "#EEEEE#"
+  ]
+}

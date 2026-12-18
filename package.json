@@ -1,0 +1,11 @@
+{
+  "name": "meo-ve-o",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Mèo Về Ổ — puzzle ghép 3 mèo cùng màu (bài Builder)",
+  "scripts": {
+    "check": "node tools/check-levels.mjs",
+    "serve": "python -m http.server 8080"
+  }
+}

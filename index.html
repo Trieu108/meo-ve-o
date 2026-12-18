@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
+  <title>Mèo Về Ổ</title>
+  <meta name="theme-color" content="#f7d9bd" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="icon" href="assets/ui/icon-192.png" />
+  <link rel="apple-touch-icon" href="assets/ui/icon-192.png" />
+  <link rel="preload" as="image" href="assets/ui/home.webp" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="booting">
+  <div id="app">
+    <header class="top">
+      <button class="btn round" id="btn-menu" title="Về màn hình chính">🏠</button>
+      <div class="title-box">
+        <div class="game-name">Mèo Về Ổ · <span class="mini-heart">❤</span> <span id="lives-mini">5</span></div>
+        <div id="level-title">Đang tải…</div>
+      </div>
+      <div class="top-right">
+        <button class="btn round small-hint" data-boost="hint" title="Gợi ý (H)">💡<span class="badge" data-count="hint">3</span></button>
+        <button class="btn round" id="btn-restart" title="Chơi lại (R)">⟲</button>
+      </div>
+    </header>
+
+    <div id="level-hint"></div>
+
+    <main id="board-wrap">
+      <div id="board"></div>
+    </main>
+
+    <section id="tray">
+      <div id="tray-house" title="Đủ 3 con cùng loại sẽ chạy vào nhà"><img src="assets/ui/house.webp" alt="Nhà mèo"></div>
+      <div class="slots"></div>
+      <div class="tray-cats"></div>
+    </section>
+
+    <footer class="boosters">
+      <button class="btn booster" data-boost="undo" title="Hoàn tác (Z)">
+        <span class="ico">↶</span><span class="lbl">Hoàn tác</span><span class="badge" data-count="undo">3</span>
+      </button>
+      <button class="btn booster" data-boost="shuffle" title="Xáo trộn (S)">
+        <span class="ico">🔀</span><span class="lbl">Xáo trộn</span><span class="badge" data-count="shuffle">1</span>
+      </button>
+      <button class="btn booster" data-boost="slot" title="Thêm 1 ô (A)">
+        <span class="ico">➕</span><span class="lbl">Thêm ô</span><span class="badge" data-count="slot">1</span>
+      </button>
+      <button class="btn booster" data-boost="magnet" title="Nam châm (M)">
+        <span class="ico">🧲</span><span class="lbl">Nam châm</span><span class="badge" data-count="magnet">1</span>
+      </button>
+    </footer>
+    <span id="sound-ico" hidden></span>
+  </div>
+
+  <!-- Màn hình chính: ảnh nền + các nút thật đặt đúng vị trí trên ảnh (toạ độ theo ảnh gốc 941×1672) -->
+  <div id="home" hidden>
+    <div class="home-bg"></div>
+    <div class="home-stage" id="home-stage">
+      <div class="h-avatar" style="--x:44;--y:50;--w:136;--h:128"><img id="home-avatar" alt="" hidden></div>
+      <button class="hot" data-home="profile" style="--x:30;--y:38;--w:155;--h:150" aria-label="Hồ sơ"></button>
+      <div class="h-coins" style="--x:292;--y:78;--w:108;--h:52"><span id="home-coins">0</span></div>
+      <button class="hot" data-home="shop" style="--x:396;--y:72;--w:66;--h:66" aria-label="Thêm xu"></button>
+      <button class="hot" data-home="lives" style="--x:486;--y:60;--w:276;--h:92" aria-label="Mạng"></button>
+      <div class="h-heart" style="--x:482;--y:56;--w:112;--h:100"><span id="home-lives">5</span></div>
+      <div class="h-lives-text" style="--x:592;--y:78;--w:106;--h:52"><span id="home-lives-text">Full</span></div>
+      <button class="hot" data-home="settings" style="--x:806;--y:50;--w:104;--h:104" aria-label="Cài đặt"></button>
+      <button class="hot cat-hot" data-home="cat" style="--x:320;--y:740;--w:320;--h:420" aria-label="Mèo"></button>
+      <button class="h-play" data-home="play" style="--x:243;--y:1211;--w:467;--h:151">
+        <img src="assets/ui/paw.webp" alt=""><span id="home-play">Màn 1</span>
+      </button>
+      <button class="hot" data-home="shop" style="--x:0;--y:1470;--w:180;--h:202" aria-label="Cửa hàng"></button>
+      <button class="hot locked" data-home="trophy" style="--x:180;--y:1470;--w:175;--h:202" aria-label="Giải đấu (chưa mở khóa)"><span class="lock">🔒</span></button>
+      <button class="hot" data-home="home" style="--x:355;--y:1420;--w:235;--h:252" aria-label="Nhà"></button>
+      <button class="hot" data-home="levels" style="--x:590;--y:1470;--w:175;--h:202" aria-label="Chọn màn"></button>
+      <button class="hot" data-home="howto" style="--x:765;--y:1470;--w:176;--h:202" aria-label="Cách chơi"></button>
+    </div>
+  </div>
+
+  <div id="fx"></div>
+  <div id="toast"></div>
+  <div id="overlay" hidden><div class="panel" id="panel"></div></div>
+
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>

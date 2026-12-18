@@ -1,0 +1,24 @@
+{
+  "name": "Màn 1 · Làm quen",
+  "difficulty": "Dễ",
+  "hint": "Ổ chỉ có 7 chỗ — đầy mà chưa ghép được là thua!",
+  "tutorial": [
+    "Chạm vào mèo đang thức",
+    "Mèo đã lên ổ! Chạm tiếp mèo cùng loại",
+    "Thêm 1 con nữa là đủ bộ 3!"
+  ],
+  "tutorialDone": "Mèo đang ngủ 💤 là bị chặn đường. Mở đường cho chúng nhé!",
+  "slots": 7,
+  "legend": {
+    "O": "orange",
+    "W": "white",
+    "B": "black"
+  },
+  "grid": [
+    "#####",
+    "#WWW#",
+    "#BBB#",
+    "#OOO#",
+    "#EEE#"
+  ]
+}

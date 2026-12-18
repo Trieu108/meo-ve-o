@@ -1,0 +1,20 @@
+{
+  "name": "Màn 4 · Hai cửa",
+  "difficulty": "Khó",
+  "hint": "Hai cửa ra nhưng đường bị cột gỗ chắn. Đừng để mèo lẻ đầy ổ!",
+  "slots": 7,
+  "legend": {
+    "O": "orange",
+    "W": "white",
+    "B": "black",
+    "S": "siamese",
+    "G": "gray"
+  },
+  "grid": [
+    "#########",
+    "#BWG#GWO#",
+    "#S#OOW#B#",
+    "#SOBOGSO#",
+    "##E###E##"
+  ]
+}

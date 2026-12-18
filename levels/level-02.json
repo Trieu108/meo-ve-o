@@ -1,0 +1,19 @@
+{
+  "name": "Màn 2 · Bốn ngăn",
+  "difficulty": "Bình thường",
+  "hint": "Mèo đang ngủ là bị chặn đường. Hãy mở đường cho chúng trước!",
+  "slots": 7,
+  "legend": {
+    "O": "orange",
+    "W": "white",
+    "B": "black",
+    "C": "siamese"
+  },
+  "grid": [
+    "#########",
+    "#C#O#C#O#",
+    "#B#C#B#O#",
+    "#W#W#B#W#",
+    "#EEEEEEE#"
+  ]
+}

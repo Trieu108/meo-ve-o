@@ -1,0 +1,21 @@
+{
+  "name": "Màn 5 · Mê cung",
+  "difficulty": "Siêu khó",
+  "hint": "Chỉ một cửa ở góc — mèo bên phải phải đi vòng qua giữa.",
+  "slots": 7,
+  "legend": {
+    "O": "orange",
+    "W": "white",
+    "B": "black",
+    "S": "siamese",
+    "G": "gray"
+  },
+  "grid": [
+    "#########",
+    "#WBS#OGO#",
+    "#G#WOS#W#",
+    "#B#W#O#O#",
+    "#OWS#GWB#",
+    "##E######"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Mèo Về Ổ",
+  "short_name": "Mèo Về Ổ",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f7d9bd",
+  "theme_color": "#f7d9bd",
+  "icons": [
+    { "src": "assets/ui/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "assets/ui/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
