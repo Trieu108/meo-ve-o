@@ -1,10 +1,10 @@
 # Mèo Về Ổ 🐾
 
 Game puzzle "ghép 3" trên điện thoại, dựng lại cơ chế chính của **Car Match – Traffic Puzzle** (Grand Games).
-Thay xe bằng mèo: chạm vào mèo đang thức để mèo đi về nhà, lên hàng ổ 7 chỗ. Gom đủ 3 mèo cùng loại thì cả 3 được giải phóng.
+Thay xe bằng mèo: chạm vào mèo đang thức để mèo đi ra khỏi bãi, lên hàng ổ 7 chỗ. Gom đủ 3 mèo cùng loại thì cả 3 chạy vào nhà mèo.
 
-- **Chơi:** `<link GitHub Pages>` (mở trên điện thoại, có thể "Thêm vào màn hình chính")
-- **Mã nguồn:** `<link repo>`
+- **Chơi:** https://trieu108.github.io/meo-ve-o/ (mở trên điện thoại, có thể "Thêm vào màn hình chính")
+- **Mã nguồn:** https://github.com/Trieu108/meo-ve-o
 - Web thuần (HTML/CSS/JS module), không cần cài đặt, không cần build.
 
 ## Luật chơi
